@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: MC - WoW Forever Polished
+## Notes: Polished quality-of-life modules for World of Warcraft Forever.
+## Author: MC
+## Version: 1.0.0
+## SavedVariables: MCWoWForeverPolishedDB
+## IconTexture: Interface\AddOns\MC\MC.png
+## X-Client: World of Warcraft Forever 1.60.1
+## X-Game: Forever
+
+MC.lua
